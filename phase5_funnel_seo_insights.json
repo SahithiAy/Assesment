@@ -1,0 +1,380 @@
+{
+    "funnel_metrics": [
+        {
+            "campaign_id": "CAMP_001",
+            "CAC": 29.33309090909091,
+            "ROAS": 4.428984950288846,
+            "Retention": 5.909090909090909,
+            "revenue_usd": 7145.37
+        },
+        {
+            "campaign_id": "CAMP_002",
+            "CAC": 1.4644240837696334,
+            "ROAS": 3.2433277917806262,
+            "Retention": 0.7015706806282722,
+            "revenue_usd": 1814.35
+        },
+        {
+            "campaign_id": "CAMP_003",
+            "CAC": 2.1359013282732446,
+            "ROAS": 1.564542207849896,
+            "Retention": 0.9449715370018975,
+            "revenue_usd": 1761.08
+        },
+        {
+            "campaign_id": "CAMP_004",
+            "CAC": 11.725462962962963,
+            "ROAS": 7.668180202945474,
+            "Retention": 3.740740740740741,
+            "revenue_usd": 9710.6
+        },
+        {
+            "campaign_id": "CAMP_005",
+            "CAC": 0.3761405835543767,
+            "ROAS": 25.69955220196749,
+            "Retention": 0.19363395225464192,
+            "revenue_usd": 7288.65
+        },
+        {
+            "campaign_id": "CAMP_006",
+            "CAC": 28.121304347826086,
+            "ROAS": 0.6881213376830192,
+            "Retention": 10.08695652173913,
+            "revenue_usd": 890.14
+        },
+        {
+            "campaign_id": "CAMP_007",
+            "CAC": 1.7541176470588236,
+            "ROAS": 8.460172801514972,
+            "Retention": 1.2975778546712802,
+            "revenue_usd": 4288.8
+        },
+        {
+            "campaign_id": "CAMP_008",
+            "CAC": 0.8857262569832401,
+            "ROAS": 14.56510769812987,
+            "Retention": 1.3268156424581006,
+            "revenue_usd": 4618.45
+        },
+        {
+            "campaign_id": "CAMP_009",
+            "CAC": 3.770731225296443,
+            "ROAS": 3.9666926975508257,
+            "Retention": 0.29051383399209485,
+            "revenue_usd": 7568.41
+        },
+        {
+            "campaign_id": "CAMP_010",
+            "CAC": 6.231961414790997,
+            "ROAS": 1.487601514854448,
+            "Retention": 0.3086816720257235,
+            "revenue_usd": 2883.18
+        },
+        {
+            "campaign_id": "CAMP_011",
+            "CAC": 8.711157894736841,
+            "ROAS": 1.3601249456232782,
+            "Retention": 1.8842105263157896,
+            "revenue_usd": 2251.17
+        },
+        {
+            "campaign_id": "CAMP_012",
+            "CAC": 1.2147727272727271,
+            "ROAS": 1.6948950955499131,
+            "Retention": 0.5292207792207793,
+            "revenue_usd": 1268.29
+        },
+        {
+            "campaign_id": "CAMP_013",
+            "CAC": 3.479722222222222,
+            "ROAS": 12.157712673957585,
+            "Retention": 2.7037037037037037,
+            "revenue_usd": 4568.99
+        },
+        {
+            "campaign_id": "CAMP_014",
+            "CAC": 2.019210155148096,
+            "ROAS": 4.918029924141882,
+            "Retention": 0.30888575458392104,
+            "revenue_usd": 7040.75
+        },
+        {
+            "campaign_id": "CAMP_015",
+            "CAC": 7.93816,
+            "ROAS": 1.0610418535277697,
+            "Retention": 3.608,
+            "revenue_usd": 1052.84
+        },
+        {
+            "campaign_id": "CAMP_016",
+            "CAC": 2.09835,
+            "ROAS": 21.908952272023257,
+            "Retention": 1.73,
+            "revenue_usd": 9194.53
+        },
+        {
+            "campaign_id": "CAMP_017",
+            "CAC": 4.165343511450382,
+            "ROAS": 4.308864494373786,
+            "Retention": 0.2099236641221374,
+            "revenue_usd": 4702.35
+        },
+        {
+            "campaign_id": "CAMP_018",
+            "CAC": 1.5405882352941176,
+            "ROAS": 10.607025582283315,
+            "Retention": 0.9235294117647059,
+            "revenue_usd": 2777.98
+        },
+        {
+            "campaign_id": "CAMP_019",
+            "CAC": 6.9312452830188676,
+            "ROAS": 0.7577390868803013,
+            "Retention": 0.7169811320754716,
+            "revenue_usd": 1391.8
+        },
+        {
+            "campaign_id": "CAMP_020",
+            "CAC": 2.005421686746988,
+            "ROAS": 3.360213277260439,
+            "Retention": 0.20180722891566266,
+            "revenue_usd": 2237.23
+        },
+        {
+            "campaign_id": "CAMP_021",
+            "CAC": 10.164525547445255,
+            "ROAS": 6.735052494003763,
+            "Retention": 1.416058394160584,
+            "revenue_usd": 9378.83
+        },
+        {
+            "campaign_id": "CAMP_022",
+            "CAC": 28.188148148148148,
+            "ROAS": 8.62402112787092,
+            "Retention": 4.777777777777778,
+            "revenue_usd": 6563.57
+        },
+        {
+            "campaign_id": "CAMP_023",
+            "CAC": 1.527043010752688,
+            "ROAS": 4.760597472098018,
+            "Retention": 0.20698924731182797,
+            "revenue_usd": 5408.61
+        },
+        {
+            "campaign_id": "CAMP_024",
+            "CAC": 2.059269565217391,
+            "ROAS": 5.694344976690765,
+            "Retention": 0.5530434782608695,
+            "revenue_usd": 6742.56
+        },
+        {
+            "campaign_id": "CAMP_025",
+            "CAC": 0.9201036269430052,
+            "ROAS": 8.707605961632316,
+            "Retention": 0.1070811744386874,
+            "revenue_usd": 4638.89
+        },
+        {
+            "campaign_id": "CAMP_026",
+            "CAC": 5.859186746987952,
+            "ROAS": 3.8223210384269373,
+            "Retention": 1.0421686746987953,
+            "revenue_usd": 7435.37
+        },
+        {
+            "campaign_id": "CAMP_027",
+            "CAC": 2.2953093525179855,
+            "ROAS": 0.5975903312354254,
+            "Retention": 0.4446043165467626,
+            "revenue_usd": 953.3
+        },
+        {
+            "campaign_id": "CAMP_028",
+            "CAC": 2.978110236220472,
+            "ROAS": 3.1079001639257577,
+            "Retention": 0.28976377952755905,
+            "revenue_usd": 5877.35
+        },
+        {
+            "campaign_id": "CAMP_029",
+            "CAC": 6.096599326599327,
+            "ROAS": 1.1084945518006948,
+            "Retention": 0.5858585858585859,
+            "revenue_usd": 2007.14
+        },
+        {
+            "campaign_id": "CAMP_030",
+            "CAC": 1.8991369047619049,
+            "ROAS": 1.2862672579962702,
+            "Retention": 0.49107142857142855,
+            "revenue_usd": 1641.56
+        },
+        {
+            "campaign_id": "CAMP_031",
+            "CAC": 2.869398148148148,
+            "ROAS": 2.0156612185847895,
+            "Retention": 0.4243827160493827,
+            "revenue_usd": 3747.86
+        },
+        {
+            "campaign_id": "CAMP_032",
+            "CAC": 2.1907926829268294,
+            "ROAS": 3.8188928163878755,
+            "Retention": 0.35365853658536583,
+            "revenue_usd": 1372.09
+        },
+        {
+            "campaign_id": "CAMP_033",
+            "CAC": 1.107755511022044,
+            "ROAS": 2.522730973099119,
+            "Retention": 0.9919839679358717,
+            "revenue_usd": 1394.49
+        },
+        {
+            "campaign_id": "CAMP_034",
+            "CAC": 0.7124303797468355,
+            "ROAS": 12.289648555488432,
+            "Retention": 1.1341772151898735,
+            "revenue_usd": 3458.43
+        },
+        {
+            "campaign_id": "CAMP_035",
+            "CAC": 0.9894080604534006,
+            "ROAS": 12.481510711694396,
+            "Retention": 0.13224181360201512,
+            "revenue_usd": 9805.35
+        },
+        {
+            "campaign_id": "CAMP_036",
+            "CAC": 7.961238938053097,
+            "ROAS": 2.407283075076143,
+            "Retention": 4.292035398230088,
+            "revenue_usd": 2165.64
+        },
+        {
+            "campaign_id": "CAMP_037",
+            "CAC": 1.712512437810945,
+            "ROAS": 0.963104455064422,
+            "Retention": 0.6666666666666666,
+            "revenue_usd": 663.03
+        },
+        {
+            "campaign_id": "CAMP_038",
+            "CAC": 6.634235294117647,
+            "ROAS": 4.582267855981747,
+            "Retention": 0.2235294117647059,
+            "revenue_usd": 7751.96
+        },
+        {
+            "campaign_id": "CAMP_039",
+            "CAC": 4.552216216216216,
+            "ROAS": 9.69610287831291,
+            "Retention": 0.34594594594594597,
+            "revenue_usd": 8165.67
+        },
+        {
+            "campaign_id": "CAMP_040",
+            "CAC": 14.701666666666666,
+            "ROAS": 5.370550391112119,
+            "Retention": 10.333333333333334,
+            "revenue_usd": 3789.89
+        },
+        {
+            "campaign_id": "CAMP_041",
+            "CAC": 2.4215020576131687,
+            "ROAS": 4.175893274419,
+            "Retention": 0.23045267489711935,
+            "revenue_usd": 4914.4
+        },
+        {
+            "campaign_id": "CAMP_042",
+            "CAC": 0.6565267727930536,
+            "ROAS": 14.708922981968875,
+            "Retention": 0.013024602026049204,
+            "revenue_usd": 6672.85
+        },
+        {
+            "campaign_id": "CAMP_043",
+            "CAC": 2.1405598958333334,
+            "ROAS": 0.5818668450986951,
+            "Retention": 0.13932291666666666,
+            "revenue_usd": 956.56
+        },
+        {
+            "campaign_id": "CAMP_044",
+            "CAC": 0.6109506398537478,
+            "ROAS": 28.47745294592896,
+            "Retention": 0.3656307129798903,
+            "revenue_usd": 9516.88
+        },
+        {
+            "campaign_id": "CAMP_045",
+            "CAC": 4.739568345323741,
+            "ROAS": 4.515007083586318,
+            "Retention": 0.6378896882494005,
+            "revenue_usd": 8923.46
+        },
+        {
+            "campaign_id": "CAMP_046",
+            "CAC": 2.9776029962546815,
+            "ROAS": 1.8732170259867675,
+            "Retention": 0.6910112359550562,
+            "revenue_usd": 2978.49
+        },
+        {
+            "campaign_id": "CAMP_047",
+            "CAC": 1.0828932038834953,
+            "ROAS": 1.1572558231275438,
+            "Retention": 0.9398058252427185,
+            "revenue_usd": 645.39
+        },
+        {
+            "campaign_id": "CAMP_048",
+            "CAC": 4.665333333333333,
+            "ROAS": 44.62055825473945,
+            "Retention": 8.355555555555556,
+            "revenue_usd": 9367.64
+        },
+        {
+            "campaign_id": "CAMP_049",
+            "CAC": 2.40321325648415,
+            "ROAS": 3.1537266987642627,
+            "Retention": 0.5100864553314121,
+            "revenue_usd": 5259.88
+        },
+        {
+            "campaign_id": "CAMP_050",
+            "CAC": 50.77034482758621,
+            "ROAS": 3.8198310172922016,
+            "Retention": 1.7586206896551724,
+            "revenue_usd": 5624.09
+        }
+    ],
+    "seo_opportunities": [
+        {
+            "seo_category": "Fitness Gear",
+            "monthly_search_volume": 28133.8,
+            "conversion_rate": 2.369
+        },
+        {
+            "seo_category": "Home Decor",
+            "monthly_search_volume": 31495.6,
+            "conversion_rate": 2.488
+        }
+    ],
+    "creative_outputs": [
+        {
+            "ad_headline": "Level Up Your Fitness: Gear Up Now!",
+            "seo_meta_description": "Shop premium fitness gear! From weights to wearables, achieve your goals with our high-quality equipment. Browse our collection today!",
+            "pdp_text": "Maximize your workout potential with our top-of-the-line fitness gear. Designed for performance and durability, this equipment will help you reach your fitness goals faster. Whether you're a beginner or a seasoned athlete, our gear will support you every step of the way. Invest in your health and fitness today!",
+            "Category": "Fitness Gear"
+        },
+        {
+            "ad_headline": "Elevate Your Space: Stunning Home Decor!",
+            "seo_meta_description": "Discover unique home decor! Find inspiration and transform your living space with our curated collection. Shop now and create your dream home.",
+            "pdp_text": "Transform your house into a home with our exquisite home decor collection. From stylish accents to functional pieces, we offer a curated selection to suit every taste and budget. Discover handcrafted treasures, modern designs, and timeless classics that will elevate your space and reflect your personal style. Browse our range of wall art, lighting, textiles, and decorative accessories to create a space you'll love coming home to. Experience the difference quality craftsmanship and thoughtful design can make.",
+            "Category": "Home Decor"
+        }
+    ]
+}
